@@ -30,6 +30,9 @@ Thumbs.db
 # Project Specific
 /public/files/
 /server/uploads/
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite.bak
 
 # Logs
 *.log
